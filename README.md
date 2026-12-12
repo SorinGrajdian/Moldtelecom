@@ -21,5 +21,3 @@ Proiectul reprezintă un concept de aplicație mobilă pentru Moldtelecom, care 
 ## Instrument utilizat
 - Figma – proiectarea interfeței și prototiparea aplicației.
 
-## Proiect
-[Deschide designul în Figma](https://www.figma.com/design/y1PFS7NSTtMx3X1LW3QfAc/Lucru-individual)
